@@ -40,6 +40,7 @@ BuildRequires:	cmake(Qt6Test)
 BuildRequires:	cmake(KF6Notifications)
 BuildRequires:	cmake(KF6DocTools)
 BuildRequires:	cmake(KF6Crash)
+BuildRequires:	cmake(KF6IconThemes)
 
 %rename plasma6-kollision
 
